@@ -18,7 +18,7 @@
 
 <p>
 ML Engineer with ~5 years across the full lifecycle — feature engineering, model development, deployment, and A/B testing.<br/>
-Building recommendation systems at TCS. Focused on NLP/LLMs, MLOps on AWS, and production-scale ML pipelines.
+Building recommendation systems. Focused on NLP/LLMs, MLOps on AWS, and production-scale ML pipelines.
 </p>
 
 </div>
@@ -90,18 +90,7 @@ Building recommendation systems at TCS. Focused on NLP/LLMs, MLOps on AWS, and p
 
 </div>
 
----
 
-## Experience
-
-| Role | Company | Period |
-|---|---|---|
-| ML Engineer · Contract | Tata Consultancy Services | Jan 2025 – Present |
-| ML Engineer · Contract | Amplitude | Apr 2024 – Jan 2025 |
-| App Development Analyst | Accenture | Oct 2021 – Aug 2023 |
-| Data Analyst Intern | MModal Solutions | Jan 2021 – Sep 2021 |
-
----
 
 <div align="center">
   <sub>M.S. Data Science &nbsp;·&nbsp; Saint Peter's University &nbsp;·&nbsp; 2025 &nbsp;·&nbsp; AWS ML Specialty (in progress)</sub>
